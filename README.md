@@ -2,13 +2,7 @@
 
 A frontend prototype for a Transportation Management System (TMS) order module. Built with React, TypeScript, and a mock API backed by `localStorage` so the team can evaluate UX and align backend contracts before the real API exists.
 
-## Live demo
-
-Deploy to [Vercel](https://vercel.com) (recommended) or Netlify:
-
-1. Push this repo to GitHub.
-2. Import the project in Vercel → Framework Preset: **Vite** → Build: `npm run build` → Output: `dist`.
-3. `vercel.json` includes SPA rewrites for React Router.
+## [Live demo](https://order-management-dashboard-topaz.vercel.app/orders)
 
 ## Quick start
 
@@ -79,20 +73,15 @@ Implemented in `src/lib/status-machine.ts` and enforced in the mock API.
 
 ## What's missing (given more time)
 
-- Unit/integration tests (React Testing Library, MSW)
+- Unit/integration tests (React Testing Library)
 - Virtualized table for very large datasets
 - Accessible combobox (cmdk / Ariakit) for carrier search
 - Optimistic updates on status change
 - E2E tests (Playwright)
 - i18n and dark mode
 - Real auth and role-based actions
-- Window appointment type UI (time range fields)
 - Export orders (CSV)
 
 ## Tech stack
 
 React 18+, TypeScript (strict), Vite 6, React Router 7, Tailwind CSS 4, Radix UI primitives, TanStack Query, Zustand, React Hook Form, Zod, ESLint, Prettier, date-fns, Sonner toasts.
-
-## License
-
-MIT — test assignment prototype.
